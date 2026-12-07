@@ -24,7 +24,7 @@
     "webpack": "^5"
   },
   "devDependencies": {
-    "eslint": "^8",
+    "eslint": "^10",
     "eslint-plugin-react": "^7",
     "eslint-plugin-react-hooks": "^4.6",
     "webpack-cli": "^4"
